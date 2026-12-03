@@ -16,24 +16,73 @@
 
             body {
                 margin: 32px;
+                color: #ddd;
+                background-color: #111;
+                background-size: 40px 40px;
+                background-image:
+                    linear-gradient(to right, #222 1px, transparent 1px),
+                    linear-gradient(to bottom, #222 1px, transparent 1px);
+            }
+            
+            a {
+                color: MediumSeaGreen;
+            }
+
+            table {
+                border: none;
+                margin: auto;
+            }
+
+            td {
+                padding: 5px;
+                vertical-align: top;
+            }
+            
+            div.bg {
+                background-color: #222;
+                padding: 5px 20px 5px 20px;
             }
         </style>
     </head>
 
     <body>
-        <h2>things hosted here:</h2>
-        <ul>
-            <li><a href="./shrublog/">the Shrublog</a></li>
-            <li><a href="./beta-red/">Beta-Red</a></li>
-            <li><a href="./gaussiapon/">Gaussiapon</a></li>
-            <li><a href="./chambered-steel">Chambered Steel</a></li>
-            <li><a href="./tutoring/">maths tutoring</a></li>
-            <li><a href="./better-learn/">Better Learn</a></li>
-            <li><a href="./go/">Shrublink</a></li>
-        </ul>
+        <table>
+            <tr>
+                <td colspan="2">
+                    <h1 style="text-align: center;">🌱</h1>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <div style="margin-right: 50px">
+                        <h2 style="margin-top: 0;">things hosted here:</h2>
+                        <ul>
+                            <li><a href="./shrublog/">the Shrublog</a></li>
+                            <li><a href="./beta-red/">Beta-Red</a></li>
+                            <li><a href="./gaussiapon/">Gaussiapon</a></li>
+                            <li><a href="./chambered-steel">Chambered Steel</a></li>
+                            <li><a href="./tutoring/">maths tutoring</a></li>
+                            <li><a href="./better-learn/">Better Learn</a></li>
+                            <li><a href="./go/">Shrublink</a></li>
+                        </ul>
+                    </div>
+                </td>
+                <td>
+                    <div class="bg" style="width: 300px;">
+                        <p>hi! i'm shrub :4</p>
+                        <p>UK cs + maths student</p>
+                        <p>into embedded systems programming and abstract algebra!</p>
+                    </div>
+                </td>
+            </tr>
 
-        <footer>
-            <a href="https://github.com/shrub719">GitHub</a> | <a href="https://tree-three.tumblr.com">Tumblr</a>
-        </footer>
+            <tr>
+                <td colspan="2">
+                    <p style="text-align: center">
+                        <a href="https://github.com/shrub719">GitHub</a> | <a href="https://tree-three.tumblr.com">Tumblr</a>
+                    </p>
+                </td>
+            </tr>
+        </table>
     </body>
 </html>
