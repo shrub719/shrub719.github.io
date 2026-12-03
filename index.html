@@ -42,6 +42,17 @@
                 background-color: #222;
                 padding: 5px 20px 5px 20px;
             }
+
+            @media only screen and (max-width: 800px) {
+                tbody tr {
+                    display: grid;
+                    grid-template-columns: 1fr;
+                }
+                tbody td {
+                    width: 100%;
+                    box-sizing: border-box;
+                }
+            }
         </style>
     </head>
 
